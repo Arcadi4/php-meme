@@ -15,5 +15,3 @@ updates:
     groups:
       npm:
         patterns: ["*"]
-    ignore:
-      - dependency-name: "vite-plus"
